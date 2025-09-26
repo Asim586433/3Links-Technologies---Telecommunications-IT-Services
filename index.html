@@ -1,0 +1,2648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3Links Technologies - Telecommunications & IT Services</title>
+    <meta name="description" content="3Links Technologies provides cutting-edge telecommunications and IT services for federal and commercial clients. Secure, reliable, and innovative solutions.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="3Links Technologies - Telecommunications & IT Services">
+    <meta property="og:description" content="Secure, reliable telecommunications and IT solutions for federal and commercial clients.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://3linkstech.com">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "3Links Technologies",
+      "url": "https://3linkstech.com",
+      "logo": "https://3linkstech.com/images/logo.png",
+      "description": "Telecommunications and IT services provider for federal and commercial clients",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Tech Drive",
+        "addressLocality": "Arlington",
+        "addressRegion": "VA",
+        "postalCode": "22201",
+        "addressCountry": "US"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-703-555-1234",
+        "contactType": "Customer Service"
+      }
+    }
+    </script>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #003366;
+            --accent-color: #ff6b00;
+            --light-color: #f8f9fa;
+            --dark-color: #333;
+            --gray-color: #6c757d;
+            --white: #ffffff;
+            --font-main: 'Roboto', sans-serif;
+            --font-heading: 'Open Sans', sans-serif;
+            --border-radius: 4px;
+            --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        body {
+            font-family: var(--font-main);
+            line-height: 1.6;
+            color: var(--dark-color);
+            background-color: var(--white);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        a {
+            text-decoration: none;
+            color: var(--primary-color);
+            transition: var(--transition);
+        }
+        
+        a:hover {
+            color: var(--accent-color);
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: var(--primary-color);
+            color: var(--white);
+            border: none;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .btn:hover {
+            background-color: var(--secondary-color);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+        
+        .btn-accent {
+            background-color: var(--accent-color);
+        }
+        
+        .btn-accent:hover {
+            background-color: #e55a00;
+        }
+        
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent-color);
+            margin: 15px auto 0;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: var(--box-shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo img {
+            height: 50px;
+            margin-right: 10px;
+        }
+        
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-menu li {
+            margin-left: 25px;
+        }
+        
+        .nav-menu a {
+            color: var(--dark-color);
+            font-weight: 500;
+            padding: 5px 0;
+            position: relative;
+        }
+        
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-color);
+            transition: var(--transition);
+        }
+        
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        
+        .search-bar {
+            display: flex;
+            margin-left: 20px;
+        }
+        
+        .search-bar input {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius) 0 0 var(--border-radius);
+            outline: none;
+        }
+        
+        .search-bar button {
+            background-color: var(--primary-color);
+            color: var(--white);
+            border: none;
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            padding: 0 15px;
+            cursor: pointer;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--dark-color);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 51, 102, 0.8), rgba(0, 51, 102, 0.8)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600"><rect width="1200" height="600" fill="%23003366"/><path d="M0,300 Q600,150 1200,300 L1200,600 L0,600 Z" fill="%230056b3"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+            padding: 150px 0;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--white);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 30px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        /* Clients Section */
+        .clients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .client-logo {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 120px;
+            transition: var(--transition);
+        }
+        
+        .client-logo:hover {
+            transform: scale(1.05);
+        }
+        
+        /* News Section */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .news-card {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            overflow: hidden;
+        }
+        
+        .news-image {
+            height: 200px;
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray-color);
+        }
+        
+        .news-content {
+            padding: 20px;
+        }
+        
+        .news-date {
+            color: var(--gray-color);
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+        
+        /* Contact Form */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+        
+        .contact-icon {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-top: 5px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius);
+            font-family: var(--font-main);
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .captcha {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .captcha-code {
+            background-color: #f0f0f0;
+            padding: 10px;
+            border-radius: var(--border-radius);
+            font-family: monospace;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--secondary-color);
+            color: var(--white);
+            padding: 60px 0 20px;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--white);
+        }
+        
+        .footer-links h3 {
+            color: var(--white);
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+        }
+        
+        .footer-links a:hover {
+            color: var(--white);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            transition: var(--transition);
+        }
+        
+        .social-links a:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+        
+        /* Page Content */
+        .page-header {
+            background-color: var(--light-color);
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .page-content {
+            padding: 80px 0;
+        }
+        
+        /* Individual Page Styles */
+        .page-nav {
+            background-color: var(--light-color);
+            padding: 20px 0;
+            margin-bottom: 40px;
+        }
+        
+        .page-nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .page-nav li {
+            margin: 0 15px;
+        }
+        
+        .page-nav a {
+            color: var(--dark-color);
+            font-weight: 500;
+        }
+        
+        .page-nav a.active {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .team-member {
+            text-align: center;
+        }
+        
+        .team-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray-color);
+        }
+        
+        .contracts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .contract-card {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 30px;
+        }
+        
+        .contract-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .contract-details {
+            margin-bottom: 20px;
+        }
+        
+        .contract-details li {
+            margin-bottom: 8px;
+            list-style-type: none;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .contract-details li:before {
+            content: "•";
+            color: var(--accent-color);
+            position: absolute;
+            left: 0;
+        }
+        
+        .case-study {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .case-study-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .case-study-logo {
+            width: 80px;
+            height: 80px;
+            background-color: #eee;
+            border-radius: var(--border-radius);
+            margin-right: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .blog-post {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .blog-meta {
+            display: flex;
+            margin-bottom: 15px;
+            color: var(--gray-color);
+            font-size: 0.9rem;
+        }
+        
+        .blog-meta span {
+            margin-right: 15px;
+        }
+        
+        /* Search Results */
+        .search-results {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 30px;
+            margin-top: 30px;
+        }
+        
+        .search-result-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .search-result-item:last-child {
+            border-bottom: none;
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal-content {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+        
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .close-modal {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--gray-color);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: var(--white);
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 50px;
+                transition: var(--transition);
+            }
+            
+            .nav-menu.active {
+                left: 0;
+            }
+            
+            .nav-menu li {
+                margin: 15px 0;
+            }
+            
+            .search-bar {
+                margin: 20px 0 0;
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+            
+            .page-nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .page-nav li {
+                margin: 5px 0;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero {
+                padding: 100px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .services-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        
+        /* Focus styles for keyboard navigation */
+        a:focus, button:focus, input:focus, textarea:focus {
+            outline: 2px solid var(--accent-color);
+            outline-offset: 2px;
+        }
+        
+        /* High contrast mode support */
+        @media (prefers-contrast: high) {
+            :root {
+                --primary-color: #0000ff;
+                --secondary-color: #000080;
+                --accent-color: #ff0000;
+            }
+        }
+        
+        /* Reduced motion support */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <!-- Placeholder logo -->
+                <div style="width: 50px; height: 50px; background-color: var(--primary-color); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 4px;">3L</div>
+                <span class="logo-text">3Links Technologies</span>
+            </div>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contracts">Contract Vehicles</a></li>
+                    <li><a href="#clients">Clients</a></li>
+                    <li><a href="#news">News & Insights</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li>
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search..." aria-label="Search" id="search-input">
+                            <button aria-label="Submit search" id="search-btn"><i class="fas fa-search"></i></button>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+        <!-- Homepage -->
+        <section id="home" class="page-section active">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="container">
+                    <h1>Innovative Telecommunications & IT Solutions</h1>
+                    <p>3Links Technologies delivers secure, reliable, and cutting-edge technology services to federal and commercial clients nationwide.</p>
+                    <a href="#contact" class="btn btn-accent">Get In Touch</a>
+                </div>
+            </section>
+
+            <!-- About Us Section -->
+            <section class="section" id="about">
+                <div class="container">
+                    <h2 class="section-title">About 3Links Technologies</h2>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;">
+                        <div>
+                            <p>Founded in 2010, 3Links Technologies has established itself as a trusted provider of telecommunications and IT services for both federal government agencies and commercial enterprises.</p>
+                            <p>Our mission is to deliver innovative, secure, and reliable technology solutions that empower our clients to achieve their objectives efficiently and effectively.</p>
+                            <p>With a team of certified professionals and strategic partnerships with leading technology providers, we bring cutting-edge solutions to complex challenges.</p>
+                            <a href="#about-page" class="btn">Learn More About Us</a>
+                        </div>
+                        <div style="background-color: #f0f0f0; height: 300px; display: flex; align-items: center; justify-content: center; border-radius: var(--border-radius);">
+                            <span style="color: var(--gray-color);">Company Image</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section class="section" id="services" style="background-color: var(--light-color);">
+                <div class="container">
+                    <h2 class="section-title">Our Services</h2>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <h3>Network Solutions</h3>
+                            <p>Design, implementation, and management of secure network infrastructures for optimal performance and reliability.</p>
+                            <a href="#services-page" class="btn" style="margin-top: 15px;">Learn More</a>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Cybersecurity</h3>
+                            <p>Comprehensive security solutions to protect your data, systems, and networks from evolving threats.</p>
+                            <a href="#services-page" class="btn" style="margin-top: 15px;">Learn More</a>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <h3>Cloud Services</h3>
+                            <p>Migration, management, and optimization of cloud infrastructure to enhance scalability and reduce costs.</p>
+                            <a href="#services-page" class="btn" style="margin-top: 15px;">Learn More</a>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <h3>Unified Communications</h3>
+                            <p>Integrated communication solutions that connect your team and streamline collaboration.</p>
+                            <a href="#services-page" class="btn" style="margin-top: 15px;">Learn More</a>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-server"></i>
+                            </div>
+                            <h3>Data Center Solutions</h3>
+                            <p>Robust data center design, implementation, and management services for maximum uptime.</p>
+                            <a href="#services-page" class="btn" style="margin-top: 15px;">Learn More</a>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h3>IT Consulting</h3>
+                            <p>Strategic technology advisory services to align your IT infrastructure with business objectives.</p>
+                            <a href="#services-page" class="btn" style="margin-top: 15px;">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contract Vehicles Section -->
+            <section class="section" id="contracts">
+                <div class="container">
+                    <h2 class="section-title">Contract Vehicles</h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                        <div style="background-color: var(--white); padding: 30px; border-radius: var(--border-radius); box-shadow: var(--box-shadow);">
+                            <h3>Federal Contracts</h3>
+                            <p>We hold multiple contract vehicles with federal agencies, including:</p>
+                            <ul style="margin-left: 20px; margin-bottom: 20px;">
+                                <li>GSA Schedule 70</li>
+                                <li>NASA SEWP V</li>
+                                <li>CIO-SP3</li>
+                                <li>Alliant 2</li>
+                            </ul>
+                            <a href="#contracts-page" class="btn">View Federal Contracts</a>
+                        </div>
+                        <div style="background-color: var(--white); padding: 30px; border-radius: var(--border-radius); box-shadow: var(--box-shadow);">
+                            <h3>Commercial Contracts</h3>
+                            <p>Our commercial contracting options include:</p>
+                            <ul style="margin-left: 20px; margin-bottom: 20px;">
+                                <li>Enterprise Agreements</li>
+                                <li>Managed Services</li>
+                                <li>Project-Based Engagements</li>
+                                <li>Consulting Services</li>
+                            </ul>
+                            <a href="#contracts-page" class="btn">View Commercial Contracts</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Clients Section -->
+            <section class="section" id="clients" style="background-color: var(--light-color);">
+                <div class="container">
+                    <h2 class="section-title">Our Clients</h2>
+                    <p style="text-align: center; max-width: 800px; margin: 0 auto 50px;">We're proud to serve a diverse portfolio of federal agencies and commercial enterprises across various industries.</p>
+                    
+                    <div class="clients-grid">
+                        <div class="client-logo">
+                            <span style="font-weight: bold; color: var(--secondary-color);">Federal Agency 1</span>
+                        </div>
+                        <div class="client-logo">
+                            <span style="font-weight: bold; color: var(--secondary-color);">Federal Agency 2</span>
+                        </div>
+                        <div class="client-logo">
+                            <span style="font-weight: bold; color: var(--secondary-color);">Commercial Client A</span>
+                        </div>
+                        <div class="client-logo">
+                            <span style="font-weight: bold; color: var(--secondary-color);">Commercial Client B</span>
+                        </div>
+                        <div class="client-logo">
+                            <span style="font-weight: bold; color: var(--secondary-color);">Federal Agency 3</span>
+                        </div>
+                        <div class="client-logo">
+                            <span style="font-weight: bold; color: var(--secondary-color);">Commercial Client C</span>
+                        </div>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: 50px;">
+                        <a href="#clients-page" class="btn">View Case Studies</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- News & Insights Section -->
+            <section class="section" id="news">
+                <div class="container">
+                    <h2 class="section-title">News & Insights</h2>
+                    <div class="news-grid">
+                        <div class="news-card">
+                            <div class="news-image">
+                                <span>News Image</span>
+                            </div>
+                            <div class="news-content">
+                                <div class="news-date">June 15, 2023</div>
+                                <h3>3Links Technologies Awarded $10M Federal Contract</h3>
+                                <p>We're excited to announce our latest contract with a federal agency to modernize their telecommunications infrastructure.</p>
+                                <a href="#news-page" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                        <div class="news-card">
+                            <div class="news-image">
+                                <span>News Image</span>
+                            </div>
+                            <div class="news-content">
+                                <div class="news-date">May 22, 2023</div>
+                                <h3>Cybersecurity Best Practices for Remote Work</h3>
+                                <p>Our experts share insights on maintaining security in distributed work environments.</p>
+                                <a href="#news-page" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                        <div class="news-card">
+                            <div class="news-image">
+                                <span>News Image</span>
+                            </div>
+                            <div class="news-content">
+                                <div class="news-date">April 10, 2023</div>
+                                <h3>Cloud Migration Strategies for Government Agencies</h3>
+                                <p>Learn about our approach to secure and efficient cloud adoption for federal clients.</p>
+                                <a href="#news-page" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: 40px;">
+                        <a href="#news-page" class="btn">View All News</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="section" id="contact" style="background-color: var(--light-color);">
+                <div class="container">
+                    <h2 class="section-title">Contact Us</h2>
+                    <div class="contact-container">
+                        <div class="contact-info">
+                            <h3>Get In Touch</h3>
+                            <p>Reach out to discuss how 3Links Technologies can support your organization's technology needs.</p>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4>Address</h4>
+                                    <p>123 Tech Drive, Suite 100<br>Arlington, VA 22201</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>(703) 555-1234</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>info@3linkstech.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="social-links">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3>Send Us a Message</h3>
+                            <form id="contact-form">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="company">Company</label>
+                                    <input type="text" id="company" class="form-control">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <input type="text" id="subject" class="form-control">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" class="form-control" required></textarea>
+                                </div>
+                                
+                                <div class="captcha">
+                                    <div class="captcha-code" id="captcha-display">A3B7C2</div>
+                                    <input type="text" id="captcha-input" class="form-control" placeholder="Enter CAPTCHA code" required>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-accent" style="width: 100%;">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- About Us Page -->
+        <section id="about-page" class="page-section">
+            <div class="page-header">
+                <div class="container">
+                    <h1>About Us</h1>
+                    <p>Learn more about 3Links Technologies, our mission, values, and leadership team.</p>
+                </div>
+            </div>
+            
+            <nav class="page-nav">
+                <div class="container">
+                    <ul>
+                        <li><a href="#about-overview" class="page-nav-link active">Overview</a></li>
+                        <li><a href="#about-mission" class="page-nav-link">Mission & Values</a></li>
+                        <li><a href="#about-leadership" class="page-nav-link">Leadership</a></li>
+                        <li><a href="#about-history" class="page-nav-link">Our History</a></li>
+                    </ul>
+                </div>
+            </nav>
+            
+            <div class="page-content">
+                <div class="container">
+                    <section id="about-overview" class="page-subsection active">
+                        <h2>Company Overview</h2>
+                        <p>3Links Technologies was founded in 2010 with a vision to provide cutting-edge telecommunications and IT solutions to both federal government agencies and commercial enterprises. Over the years, we have grown into a trusted partner for organizations seeking reliable, secure, and innovative technology services.</p>
+                        
+                        <p>Our team consists of certified professionals with expertise across various technology domains. We maintain strategic partnerships with leading technology providers to ensure we can deliver the most current and effective solutions to our clients.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin: 40px 0;">
+                            <div style="text-align: center;">
+                                <div style="font-size: 3rem; color: var(--primary-color); font-weight: bold;">13+</div>
+                                <div>Years in Business</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 3rem; color: var(--primary-color); font-weight: bold;">50+</div>
+                                <div>Certified Professionals</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 3rem; color: var(--primary-color); font-weight: bold;">100+</div>
+                                <div>Successful Projects</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 3rem; color: var(--primary-color); font-weight: bold;">15+</div>
+                                <div>Federal Contracts</div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="about-mission" class="page-subsection">
+                        <h2>Our Mission & Values</h2>
+                        <p>At 3Links Technologies, our mission is to deliver innovative, secure, and reliable technology solutions that empower our clients to achieve their objectives efficiently and effectively.</p>
+                        
+                        <h3>Our Core Values</h3>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px;">
+                            <div>
+                                <h4>Excellence</h4>
+                                <p>We strive for excellence in everything we do, from project planning to execution and support.</p>
+                            </div>
+                            <div>
+                                <h4>Integrity</h4>
+                                <p>We conduct business with the highest ethical standards and maintain transparency with our clients.</p>
+                            </div>
+                            <div>
+                                <h4>Innovation</h4>
+                                <p>We continuously explore new technologies and methodologies to deliver cutting-edge solutions.</p>
+                            </div>
+                            <div>
+                                <h4>Collaboration</h4>
+                                <p>We work closely with our clients as partners to understand their unique needs and challenges.</p>
+                            </div>
+                            <div>
+                                <h4>Reliability</h4>
+                                <p>We deliver on our promises and ensure our solutions are dependable and secure.</p>
+                            </div>
+                            <div>
+                                <h4>Customer Focus</h4>
+                                <p>Our clients' success is our success, and we tailor our services to meet their specific requirements.</p>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="about-leadership" class="page-subsection">
+                        <h2>Leadership Team</h2>
+                        <p>Our leadership team brings decades of combined experience in telecommunications, IT services, and federal contracting.</p>
+                        
+                        <div class="team-grid">
+                            <div class="team-member">
+                                <div class="team-photo">
+                                    <span>Photo</span>
+                                </div>
+                                <h3>Sarah Johnson</h3>
+                                <p style="color: var(--primary-color); font-weight: 600;">CEO & Founder</p>
+                                <p>Sarah founded 3Links Technologies in 2010 after 15 years in the telecommunications industry. She holds an MBA from Georgetown University.</p>
+                            </div>
+                            <div class="team-member">
+                                <div class="team-photo">
+                                    <span>Photo</span>
+                                </div>
+                                <h3>Michael Chen</h3>
+                                <p style="color: var(--primary-color); font-weight: 600;">CTO</p>
+                                <p>Michael leads our technology strategy with over 20 years of experience in IT infrastructure and cybersecurity.</p>
+                            </div>
+                            <div class="team-member">
+                                <div class="team-photo">
+                                    <span>Photo</span>
+                                </div>
+                                <h3>Robert Williams</h3>
+                                <p style="color: var(--primary-color); font-weight: 600;">VP of Federal Operations</p>
+                                <p>Robert manages our federal contracts and brings extensive experience in government IT procurement.</p>
+                            </div>
+                            <div class="team-member">
+                                <div class="team-photo">
+                                    <span>Photo</span>
+                                </div>
+                                <h3>Lisa Martinez</h3>
+                                <p style="color: var(--primary-color); font-weight: 600;">VP of Commercial Services</p>
+                                <p>Lisa oversees our commercial client engagements and has a background in enterprise technology solutions.</p>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="about-history" class="page-subsection">
+                        <h2>Our History</h2>
+                        <p>3Links Technologies has evolved significantly since its founding, expanding our service offerings and client base.</p>
+                        
+                        <div style="position: relative; margin: 40px 0; padding-left: 30px; border-left: 3px solid var(--accent-color);">
+                            <div style="margin-bottom: 40px; position: relative;">
+                                <div style="position: absolute; left: -40px; top: 0; width: 30px; height: 30px; background-color: var(--accent-color); border-radius: 50%;"></div>
+                                <h3>2010</h3>
+                                <p>3Links Technologies founded with focus on telecommunications services for small businesses.</p>
+                            </div>
+                            <div style="margin-bottom: 40px; position: relative;">
+                                <div style="position: absolute; left: -40px; top: 0; width: 30px; height: 30px; background-color: var(--accent-color); border-radius: 50%;"></div>
+                                <h3>2013</h3>
+                                <p>Expanded into IT services and secured first federal contract.</p>
+                            </div>
+                            <div style="margin-bottom: 40px; position: relative;">
+                                <div style="position: absolute; left: -40px; top: 0; width: 30px; height: 30px; background-color: var(--accent-color); border-radius: 50%;"></div>
+                                <h3>2016</h3>
+                                <p>Added cybersecurity services and achieved significant growth in commercial sector.</p>
+                            </div>
+                            <div style="margin-bottom: 40px; position: relative;">
+                                <div style="position: absolute; left: -40px; top: 0; width: 30px; height: 30px; background-color: var(--accent-color); border-radius: 50%;"></div>
+                                <h3>2019</h3>
+                                <p>Expanded cloud services division and opened new headquarters in Arlington, VA.</p>
+                            </div>
+                            <div style="margin-bottom: 40px; position: relative;">
+                                <div style="position: absolute; left: -40px; top: 0; width: 30px; height: 30px; background-color: var(--accent-color); border-radius: 50%;"></div>
+                                <h3>2023</h3>
+                                <p>Celebrated 13 years in business with over 100 successful projects completed.</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Page -->
+        <section id="services-page" class="page-section">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Our Services</h1>
+                    <p>Comprehensive telecommunications and IT solutions tailored to your organization's needs.</p>
+                </div>
+            </div>
+            
+            <nav class="page-nav">
+                <div class="container">
+                    <ul>
+                        <li><a href="#services-all" class="page-nav-link active">All Services</a></li>
+                        <li><a href="#services-telecom" class="page-nav-link">Telecommunications</a></li>
+                        <li><a href="#services-it" class="page-nav-link">IT Services</a></li>
+                        <li><a href="#services-security" class="page-nav-link">Security</a></li>
+                        <li><a href="#services-cloud" class="page-nav-link">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+            </nav>
+            
+            <div class="page-content">
+                <div class="container">
+                    <section id="services-all" class="page-subsection active">
+                        <h2>Our Comprehensive Service Offerings</h2>
+                        <p>3Links Technologies provides a full spectrum of telecommunications and IT services designed to meet the unique requirements of federal and commercial clients.</p>
+                        
+                        <div class="services-grid">
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-network-wired"></i>
+                                </div>
+                                <h3>Network Solutions</h3>
+                                <p>Design, implementation, and management of secure network infrastructures for optimal performance and reliability.</p>
+                                <a href="#service-detail" class="btn" style="margin-top: 15px;" data-service="network">Learn More</a>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <h3>Cybersecurity</h3>
+                                <p>Comprehensive security solutions to protect your data, systems, and networks from evolving threats.</p>
+                                <a href="#service-detail" class="btn" style="margin-top: 15px;" data-service="cybersecurity">Learn More</a>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-cloud"></i>
+                                </div>
+                                <h3>Cloud Services</h3>
+                                <p>Migration, management, and optimization of cloud infrastructure to enhance scalability and reduce costs.</p>
+                                <a href="#service-detail" class="btn" style="margin-top: 15px;" data-service="cloud">Learn More</a>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <h3>Unified Communications</h3>
+                                <p>Integrated communication solutions that connect your team and streamline collaboration.</p>
+                                <a href="#service-detail" class="btn" style="margin-top: 15px;" data-service="communications">Learn More</a>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <h3>Data Center Solutions</h3>
+                                <p>Robust data center design, implementation, and management services for maximum uptime.</p>
+                                <a href="#service-detail" class="btn" style="margin-top: 15px;" data-service="datacenter">Learn More</a>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <h3>IT Consulting</h3>
+                                <p>Strategic technology advisory services to align your IT infrastructure with business objectives.</p>
+                                <a href="#service-detail" class="btn" style="margin-top: 15px;" data-service="consulting">Learn More</a>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="services-telecom" class="page-subsection">
+                        <h2>Telecommunications Services</h2>
+                        <p>Our telecommunications solutions ensure reliable, secure, and high-performance connectivity for your organization.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px;">
+                            <div>
+                                <h3>Voice Solutions</h3>
+                                <p>IP telephony, VoIP systems, and unified communications platforms tailored to your needs.</p>
+                            </div>
+                            <div>
+                                <h3>Data Networks</h3>
+                                <p>Design and implementation of robust data networks with guaranteed performance levels.</p>
+                            </div>
+                            <div>
+                                <h3>Wireless Solutions</h3>
+                                <p>Secure wireless networks and mobile connectivity solutions for modern workplaces.</p>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="services-it" class="page-subsection">
+                        <h2>IT Services</h2>
+                        <p>Comprehensive IT solutions to support your organization's technology infrastructure and operations.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px;">
+                            <div>
+                                <h3>Infrastructure Management</h3>
+                                <p>End-to-end management of your IT infrastructure to ensure optimal performance and reliability.</p>
+                            </div>
+                            <div>
+                                <h3>Help Desk Support</h3>
+                                <p>24/7 technical support services to resolve issues quickly and minimize downtime.</p>
+                            </div>
+                            <div>
+                                <h3>System Integration</h3>
+                                <p>Seamless integration of new technologies with your existing systems and workflows.</p>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="services-security" class="page-subsection">
+                        <h2>Security Services</h2>
+                        <p>Protect your organization from cyber threats with our comprehensive security solutions.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px;">
+                            <div>
+                                <h3>Risk Assessment</h3>
+                                <p>Comprehensive evaluation of your security posture and identification of vulnerabilities.</p>
+                            </div>
+                            <div>
+                                <h3>Threat Monitoring</h3>
+                                <p>24/7 monitoring and detection of potential security threats to your systems.</p>
+                            </div>
+                            <div>
+                                <h3>Incident Response</h3>
+                                <p>Rapid response and recovery services in the event of a security incident.</p>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="services-cloud" class="page-subsection">
+                        <h2>Cloud Solutions</h2>
+                        <p>Leverage the power of cloud computing with our migration, management, and optimization services.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px;">
+                            <div>
+                                <h3>Cloud Migration</h3>
+                                <p>Strategic planning and execution of cloud migration projects with minimal disruption.</p>
+                            </div>
+                            <div>
+                                <h3>Cloud Management</h3>
+                                <p>Ongoing management and optimization of your cloud infrastructure for cost efficiency.</p>
+                            </div>
+                            <div>
+                                <h3>Hybrid Solutions</h3>
+                                <p>Integration of cloud and on-premises systems for flexible, scalable infrastructure.</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contract Vehicles Page -->
+        <section id="contracts-page" class="page-section">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Contract Vehicles</h1>
+                    <p>Explore our federal and commercial contracting options to engage with 3Links Technologies.</p>
+                </div>
+            </div>
+            
+            <nav class="page-nav">
+                <div class="container">
+                    <ul>
+                        <li><a href="#contracts-federal" class="page-nav-link active">Federal Contracts</a></li>
+                        <li><a href="#contracts-commercial" class="page-nav-link">Commercial Contracts</a></li>
+                        <li><a href="#contracts-process" class="page-nav-link">Contracting Process</a></li>
+                    </ul>
+                </div>
+            </nav>
+            
+            <div class="page-content">
+                <div class="container">
+                    <section id="contracts-federal" class="page-subsection active">
+                        <h2>Federal Contract Vehicles</h2>
+                        <p>3Links Technologies holds multiple contract vehicles with federal agencies, enabling streamlined procurement of our services.</p>
+                        
+                        <div class="contracts-grid">
+                            <div class="contract-card">
+                                <h3>GSA Schedule 70</h3>
+                                <p>Our GSA Schedule 70 contract provides federal agencies with access to our comprehensive IT services and solutions.</p>
+                                <div class="contract-details">
+                                    <h4>Contract Details:</h4>
+                                    <ul>
+                                        <li>Contract Number: GS-35F-1234A</li>
+                                        <li>Period: 05/15/2020 - 05/14/2025</li>
+                                        <li>Scope: IT Services, Telecommunications, Cybersecurity</li>
+                                        <li>Points of Contact: Robert Williams, Lisa Martinez</li>
+                                    </ul>
+                                </div>
+                                <a href="#contact" class="btn">Contact Us</a>
+                            </div>
+                            
+                            <div class="contract-card">
+                                <h3>NASA SEWP V</h3>
+                                <p>Through NASA SEWP V, we provide IT products and services to federal agencies with streamlined acquisition.</p>
+                                <div class="contract-details">
+                                    <h4>Contract Details:</h4>
+                                    <ul>
+                                        <li>Contract Number: NNG15SC03B</li>
+                                        <li>Period: 05/01/2015 - 04/30/2025</li>
+                                        <li>Scope: IT Products, Software, Services</li>
+                                        <li>Points of Contact: Michael Chen, Robert Williams</li>
+                                    </ul>
+                                </div>
+                                <a href="#contact" class="btn">Contact Us</a>
+                            </div>
+                            
+                            <div class="contract-card">
+                                <h3>CIO-SP3</h3>
+                                <p>Our CIO-SP3 contract supports federal health IT requirements with a broad range of services.</p>
+                                <div class="contract-details">
+                                    <h4>Contract Details:</h4>
+                                    <ul>
+                                        <li>Contract Number: 75N98119D00012</li>
+                                        <li>Period: 06/01/2019 - 05/31/2029</li>
+                                        <li>Scope: Health IT, Telecommunications, IT Services</li>
+                                        <li>Points of Contact: Sarah Johnson, Robert Williams</li>
+                                    </ul>
+                                </div>
+                                <a href="#contact" class="btn">Contact Us</a>
+                            </div>
+                            
+                            <div class="contract-card">
+                                <h3>Alliant 2</h3>
+                                <p>The Alliant 2 GWAC provides integrated IT solutions for federal agencies with a focus on emerging technologies.</p>
+                                <div class="contract-details">
+                                    <h4>Contract Details:</h4>
+                                    <ul>
+                                        <li>Contract Number: 47QREA20D0006</li>
+                                        <li>Period: 11/01/2020 - 10/31/2030</li>
+                                        <li>Scope: Integrated IT Solutions, Cloud, Cybersecurity</li>
+                                        <li>Points of Contact: Michael Chen, Lisa Martinez</li>
+                                    </ul>
+                                </div>
+                                <a href="#contact" class="btn">Contact Us</a>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="contracts-commercial" class="page-subsection">
+                        <h2>Commercial Contract Options</h2>
+                        <p>We offer flexible contracting options for commercial clients to meet various business needs and requirements.</p>
+                        
+                        <div class="contracts-grid">
+                            <div class="contract-card">
+                                <h3>Enterprise Agreements</h3>
+                                <p>Comprehensive agreements for large organizations requiring ongoing IT and telecommunications support.</p>
+                                <div class="contract-details">
+                                    <h4>Key Features:</h4>
+                                    <ul>
+                                        <li>Customized service level agreements (SLAs)</li>
+                                        <li>Predictable pricing with volume discounts</li>
+                                        <li>Dedicated account management</li>
+                                        <li>Flexible term options (1-5 years)</li>
+                                    </ul>
+                                </div>
+                                <a href="#contact" class="btn">Contact Us</a>
+                            </div>
+                            
+                            <div class="contract-card">
+                                <h3>Managed Services</h3>
+                                <p>Outsource your IT operations to our team of experts with predictable monthly pricing.</p>
+                                <div class="contract-details">
+                                    <h4>Key Features:</h4>
+                                    <ul>
+                                        <li>24/7 monitoring and support</li>
+                                        <li>Proactive maintenance and updates</li>
+                                        <li>Comprehensive reporting</li>
+                                        <li>Flexible service tiers</li>
+                                    </ul>
+                                </div>
+                                <a href="#contact" class="btn">Contact Us</a>
+                            </div>
+                            
+                            <div class="contract-card">
+                                <h3>Project-Based Engagements</h3>
+                                <p>Fixed-price or time-and-materials engagements for specific projects or initiatives.</p>
+                                <div class="contract-details">
+                                    <h4>Key Features:</h4>
+                                    <ul>
+                                        <li>Clear project scope and deliverables</li>
+                                        <li>Fixed pricing or transparent billing</li>
+                                        <li>Dedicated project management</li>
+                                        <li>Flexible engagement models</li>
+                                    </ul>
+                                </div>
+                                <a href="#contact" class="btn">Contact Us</a>
+                            </div>
+                            
+                            <div class="contract-card">
+                                <h3>Consulting Services</h3>
+                                <p>Strategic advisory services to help you plan and optimize your technology investments.</p>
+                                <div class="contract-details">
+                                    <h4>Key Features:</h4>
+                                    <ul>
+                                        <li>Expert technology advisory</li>
+                                        <li>Architecture and planning services</li>
+                                        <li>Vendor selection assistance</li>
+                                        <li>Implementation guidance</li>
+                                    </ul>
+                                </div>
+                                <a href="#contact" class="btn">Contact Us</a>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="contracts-process" class="page-subsection">
+                        <h2>Our Contracting Process</h2>
+                        <p>We've streamlined our contracting process to make it easy for federal and commercial clients to engage with us.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin: 40px 0;">
+                            <div style="text-align: center;">
+                                <div style="width: 80px; height: 80px; background-color: var(--primary-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem; font-weight: bold;">1</div>
+                                <h3>Discovery</h3>
+                                <p>We begin by understanding your requirements, constraints, and objectives.</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="width: 80px; height: 80px; background-color: var(--primary-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem; font-weight: bold;">2</div>
+                                <h3>Solution Design</h3>
+                                <p>Our experts design a tailored solution that meets your specific needs.</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="width: 80px; height: 80px; background-color: var(--primary-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem; font-weight: bold;">3</div>
+                                <h3>Proposal</h3>
+                                <p>We provide a detailed proposal with pricing, timelines, and deliverables.</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="width: 80px; height: 80px; background-color: var(--primary-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem; font-weight: bold;">4</div>
+                                <h3>Contracting</h3>
+                                <p>We work with your procurement team to execute the appropriate contract vehicle.</p>
+                            </div>
+                        </div>
+                        
+                        <div style="background-color: var(--light-color); padding: 30px; border-radius: var(--border-radius); margin-top: 40px;">
+                            <h3>Need Assistance with Procurement?</h3>
+                            <p>Our team can help guide you through the procurement process, whether you're a federal agency or commercial organization. Contact us to speak with our contracts specialists.</p>
+                            <a href="#contact" class="btn" style="margin-top: 15px;">Contact Our Contracts Team</a>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clients Page -->
+        <section id="clients-page" class="page-section">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Our Clients</h1>
+                    <p>We're proud to serve a diverse portfolio of federal agencies and commercial enterprises.</p>
+                </div>
+            </div>
+            
+            <nav class="page-nav">
+                <div class="container">
+                    <ul>
+                        <li><a href="#clients-overview" class="page-nav-link active">Client Portfolio</a></li>
+                        <li><a href="#clients-federal" class="page-nav-link">Federal Clients</a></li>
+                        <li><a href="#clients-commercial" class="page-nav-link">Commercial Clients</a></li>
+                        <li><a href="#clients-case-studies" class="page-nav-link">Case Studies</a></li>
+                    </ul>
+                </div>
+            </nav>
+            
+            <div class="page-content">
+                <div class="container">
+                    <section id="clients-overview" class="page-subsection active">
+                        <h2>Our Client Portfolio</h2>
+                        <p>3Links Technologies serves a diverse range of clients across multiple sectors, delivering tailored solutions to meet their unique challenges and objectives.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin: 40px 0;">
+                            <div class="client-logo">
+                                <span style="font-weight: bold; color: var(--secondary-color);">Department of Defense</span>
+                            </div>
+                            <div class="client-logo">
+                                <span style="font-weight: bold; color: var(--secondary-color);">Department of Health</span>
+                            </div>
+                            <div class="client-logo">
+                                <span style="font-weight: bold; color: var(--secondary-color);">NASA</span>
+                            </div>
+                            <div class="client-logo">
+                                <span style="font-weight: bold; color: var(--secondary-color);">Financial Services Inc.</span>
+                            </div>
+                            <div class="client-logo">
+                                <span style="font-weight: bold; color: var(--secondary-color);">Healthcare System</span>
+                            </div>
+                            <div class="client-logo">
+                                <span style="font-weight: bold; color: var(--secondary-color);">Manufacturing Corp</span>
+                            </div>
+                            <div class="client-logo">
+                                <span style="font-weight: bold; color: var(--secondary-color);">Department of Energy</span>
+                            </div>
+                            <div class="client-logo">
+                                <span style="font-weight: bold; color: var(--secondary-color);">Retail Chain</span>
+                            </div>
+                        </div>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px;">
+                            <div style="text-align: center;">
+                                <div style="font-size: 3rem; color: var(--primary-color); font-weight: bold;">15+</div>
+                                <div>Federal Agencies Served</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 3rem; color: var(--primary-color); font-weight: bold;">25+</div>
+                                <div>Commercial Clients</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 3rem; color: var(--primary-color); font-weight: bold;">98%</div>
+                                <div>Client Retention Rate</div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="clients-federal" class="page-subsection">
+                        <h2>Federal Clients</h2>
+                        <p>We have extensive experience serving federal government agencies with secure, compliant, and innovative technology solutions.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px;">
+                            <div>
+                                <h3>Department of Defense</h3>
+                                <p>Provided secure telecommunications infrastructure and cybersecurity services for multiple DoD components.</p>
+                                <ul>
+                                    <li>Secure voice and data networks</li>
+                                    <li>Cybersecurity monitoring and incident response</li>
+                                    <li>Compliance with DoD security standards</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>Department of Health and Human Services</h3>
+                                <p>Implemented cloud solutions and data analytics platforms to support public health initiatives.</p>
+                                <ul>
+                                    <li>Cloud migration and management</li>
+                                    <li>Data analytics and visualization</li>
+                                    <li>Health IT system integration</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>NASA</h3>
+                                <p>Delivered IT infrastructure and collaboration tools to support NASA's mission operations.</p>
+                                <ul>
+                                    <li>Network infrastructure upgrades</li>
+                                    <li>Unified communications solutions</li>
+                                    <li>Data center modernization</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>Department of Energy</h3>
+                                <p>Provided cybersecurity services and incident response support for critical energy infrastructure.</p>
+                                <ul>
+                                    <li>Threat detection and monitoring</li>
+                                    <li>Security assessment and compliance</li>
+                                    <li>Incident response planning</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="clients-commercial" class="page-subsection">
+                        <h2>Commercial Clients</h2>
+                        <p>Our commercial clients span multiple industries, from finance and healthcare to manufacturing and retail.</p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px;">
+                            <div>
+                                <h3>Financial Services</h3>
+                                <p>Implemented secure trading platforms and compliance monitoring systems for financial institutions.</p>
+                                <ul>
+                                    <li>High-frequency trading infrastructure</li>
+                                    <li>Regulatory compliance solutions</li>
+                                    <li>Disaster recovery systems</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>Healthcare</h3>
+                                <p>Deployed electronic health record systems and secure patient data platforms for healthcare providers.</p>
+                                <ul>
+                                    <li>EHR implementation and integration</li>
+                                    <li>HIPAA-compliant data security</li>
+                                    <li>Telemedicine infrastructure</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>Manufacturing</h3>
+                                <p>Developed IoT and automation solutions to optimize manufacturing processes and supply chain operations.</p>
+                                <ul>
+                                    <li>Industrial IoT implementation</li>
+                                    <li>Supply chain visibility systems</li>
+                                    <li>Predictive maintenance platforms</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>Retail</h3>
+                                <p>Created omnichannel retail platforms and customer analytics systems for national retail chains.</p>
+                                <ul>
+                                    <li>E-commerce platform development</li>
+                                    <li>Customer data analytics</li>
+                                    <li>Inventory management systems</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="clients-case-studies" class="page-subsection">
+                        <h2>Case Studies</h2>
+                        <p>Explore how we've helped our clients overcome challenges and achieve their objectives.</p>
+                        
+                        <div class="case-study">
+                            <div class="case-study-header">
+                                <div class="case-study-logo">
+                                    <span>Logo</span>
+                                </div>
+                                <div>
+                                    <h3>Federal Agency Network Modernization</h3>
+                                    <p>Securing communications for a critical government agency</p>
+                                </div>
+                            </div>
+                            <h4>Challenge</h4>
+                            <p>A federal agency with national security responsibilities needed to modernize its aging telecommunications infrastructure to support secure voice and data communications across multiple locations.</p>
+                            
+                            <h4>Solution</h4>
+                            <p>We designed and implemented a secure, redundant network architecture with encrypted communications, multi-factor authentication, and continuous monitoring capabilities.</p>
+                            
+                            <h4>Results</h4>
+                            <ul>
+                                <li>99.99% network uptime achieved</li>
+                                <li>50% reduction in security incidents</li>
+                                <li>Enhanced collaboration between field offices</li>
+                                <li>Compliance with federal security standards</li>
+                            </ul>
+                            
+                            <a href="#contact" class="btn" style="margin-top: 20px;">Learn More About This Project</a>
+                        </div>
+                        
+                        <div class="case-study">
+                            <div class="case-study-header">
+                                <div class="case-study-logo">
+                                    <span>Logo</span>
+                                </div>
+                                <div>
+                                    <h3>Healthcare Cloud Migration</h3>
+                                    <p>Enabling data-driven healthcare delivery</p>
+                                </div>
+                            </div>
+                            <h4>Challenge</h4>
+                            <p>A regional healthcare system needed to migrate from legacy on-premises systems to a cloud-based infrastructure to improve data accessibility, enhance patient care, and reduce costs.</p>
+                            
+                            <h4>Solution</h4>
+                            <p>We developed a phased migration strategy that moved electronic health records, imaging systems, and patient portals to a secure HIPAA-compliant cloud environment.</p>
+                            
+                            <h4>Results</h4>
+                            <ul>
+                                <li>30% reduction in IT infrastructure costs</li>
+                                <li>Improved physician access to patient data</li>
+                                <li>Enhanced disaster recovery capabilities</li>
+                                <li>Scalable platform for future growth</li>
+                            </ul>
+                            
+                            <a href="#contact" class="btn" style="margin-top: 20px;">Learn More About This Project</a>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- News & Insights Page -->
+        <section id="news-page" class="page-section">
+            <div class="page-header">
+                <div class="container">
+                    <h1>News & Insights</h1>
+                    <p>Stay updated with the latest news, insights, and thought leadership from 3Links Technologies.</p>
+                </div>
+            </div>
+            
+            <nav class="page-nav">
+                <div class="container">
+                    <ul>
+                        <li><a href="#news-all" class="page-nav-link active">All News</a></li>
+                        <li><a href="#news-company" class="page-nav-link">Company News</a></li>
+                        <li><a href="#news-insights" class="page-nav-link">Industry Insights</a></li>
+                        <li><a href="#news-events" class="page-nav-link">Events</a></li>
+                    </ul>
+                </div>
+            </nav>
+            
+            <div class="page-content">
+                <div class="container">
+                    <section id="news-all" class="page-subsection active">
+                        <h2>Latest News & Updates</h2>
+                        
+                        <div class="news-grid">
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <span>News Image</span>
+                                </div>
+                                <div class="news-content">
+                                    <div class="news-date">June 15, 2023 | Company News</div>
+                                    <h3>3Links Technologies Awarded $10M Federal Contract</h3>
+                                    <p>We're excited to announce our latest contract with a federal agency to modernize their telecommunications infrastructure. This five-year engagement will involve network upgrades, cybersecurity enhancements, and cloud migration services.</p>
+                                    <a href="#news-detail" class="read-more" data-news="contract-award">Read More</a>
+                                </div>
+                            </div>
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <span>News Image</span>
+                                </div>
+                                <div class="news-content">
+                                    <div class="news-date">May 22, 2023 | Industry Insights</div>
+                                    <h3>Cybersecurity Best Practices for Remote Work</h3>
+                                    <p>As remote work becomes increasingly common, organizations must adapt their security practices. Our experts share insights on maintaining security in distributed work environments, including endpoint protection, secure access, and employee training.</p>
+                                    <a href="#news-detail" class="read-more" data-news="cybersecurity-remote">Read More</a>
+                                </div>
+                            </div>
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <span>News Image</span>
+                                </div>
+                                <div class="news-content">
+                                    <div class="news-date">April 10, 2023 | Industry Insights</div>
+                                    <h3>Cloud Migration Strategies for Government Agencies</h3>
+                                    <p>Government agencies face unique challenges when migrating to the cloud. Learn about our approach to secure and efficient cloud adoption for federal clients, including compliance considerations, data classification, and migration methodologies.</p>
+                                    <a href="#news-detail" class="read-more" data-news="cloud-migration">Read More</a>
+                                </div>
+                            </div>
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <span>News Image</span>
+                                </div>
+                                <div class="news-content">
+                                    <div class="news-date">March 28, 2023 | Company News</div>
+                                    <h3>3Links Technologies Achieves ISO 27001 Certification</h3>
+                                    <p>We're proud to announce that 3Links Technologies has achieved ISO 27001 certification for our information security management system. This certification demonstrates our commitment to protecting client data and maintaining the highest security standards.</p>
+                                    <a href="#news-detail" class="read-more" data-news="iso-certification">Read More</a>
+                                </div>
+                            </div>
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <span>News Image</span>
+                                </div>
+                                <div class="news-content">
+                                    <div class="news-date">February 15, 2023 | Events</div>
+                                    <h3>Join Us at the Federal IT Summit 2023</h3>
+                                    <p>3Links Technologies will be exhibiting at the Federal IT Summit in Washington, DC next month. Visit our booth to learn about our latest solutions and speak with our experts about your technology challenges.</p>
+                                    <a href="#news-detail" class="read-more" data-news="it-summit">Read More</a>
+                                </div>
+                            </div>
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <span>News Image</span>
+                                </div>
+                                <div class="news-content">
+                                    <div class="news-date">January 30, 2023 | Industry Insights</div>
+                                    <h3>The Future of 5G in Government Communications</h3>
+                                    <p>5G technology promises to transform government communications with higher speeds, lower latency, and greater connectivity. Explore the potential applications of 5G in public safety, emergency response, and citizen services.</p>
+                                    <a href="#news-detail" class="read-more" data-news="5g-government">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div style="text-align: center; margin-top: 40px;">
+                            <button class="btn" id="load-more-news">Load More News</button>
+                        </div>
+                    </section>
+                    
+                    <section id="news-company" class="page-subsection">
+                        <h2>Company News</h2>
+                        <p>Stay updated with the latest announcements and developments from 3Links Technologies.</p>
+                        
+                        <div class="blog-post">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> June 15, 2023</span>
+                                <span><i class="far fa-user"></i> Sarah Johnson</span>
+                            </div>
+                            <h3>3Links Technologies Awarded $10M Federal Contract</h3>
+                            <p>We are thrilled to announce that 3Links Technologies has been awarded a $10 million contract with a federal agency to modernize their telecommunications infrastructure. This five-year engagement represents a significant milestone for our company and demonstrates our growing capabilities in the federal space.</p>
+                            <p>The project will involve comprehensive network upgrades, enhanced cybersecurity measures, and migration of key systems to a secure cloud environment. Our team will work closely with agency stakeholders to ensure a smooth transition with minimal disruption to operations.</p>
+                            <p>"This contract award reflects our commitment to delivering innovative solutions that address the unique challenges faced by federal agencies," said Sarah Johnson, CEO of 3Links Technologies. "We look forward to partnering with the agency to enhance their communications capabilities and support their mission."</p>
+                            <p>The project is scheduled to begin in Q3 2023, with initial phases focused on assessment and planning. We expect to complete the infrastructure modernization within 24 months, followed by ongoing support and optimization services.</p>
+                        </div>
+                        
+                        <div class="blog-post">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> March 28, 2023</span>
+                                <span><i class="far fa-user"></i> Michael Chen</span>
+                            </div>
+                            <h3>3Links Technologies Achieves ISO 27001 Certification</h3>
+                            <p>3Links Technologies is proud to announce that we have achieved ISO 27001 certification for our information security management system (ISMS). This internationally recognized standard demonstrates our commitment to protecting client data and maintaining the highest security standards across our operations.</p>
+                            <p>The certification process involved a comprehensive audit of our security policies, procedures, and controls by an independent certification body. Our ISMS covers all aspects of information security, including risk management, access control, incident response, and business continuity.</p>
+                            <p>"Achieving ISO 27001 certification was a strategic priority for our organization," said Michael Chen, CTO of 3Links Technologies. "In today's threat landscape, clients need assurance that their data is protected by robust security practices. This certification validates our commitment to security excellence."</p>
+                            <p>The ISO 27001 certification will enhance our ability to serve clients with stringent security requirements, particularly in the federal and regulated commercial sectors. It complements our existing certifications and compliance frameworks, including NIST 800-53 and FedRAMP alignment.</p>
+                        </div>
+                    </section>
+                    
+                    <section id="news-insights" class="page-subsection">
+                        <h2>Industry Insights</h2>
+                        <p>Expert perspectives on technology trends, best practices, and industry developments.</p>
+                        
+                        <div class="blog-post">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> May 22, 2023</span>
+                                <span><i class="far fa-user"></i> Robert Williams</span>
+                                <span><i class="far fa-clock"></i> 5 min read</span>
+                            </div>
+                            <h3>Cybersecurity Best Practices for Remote Work</h3>
+                            <p>The shift to remote work has transformed how organizations operate, but it has also introduced new security challenges. With employees accessing corporate resources from various locations and devices, traditional perimeter-based security models are no longer sufficient. In this article, we explore best practices for securing remote work environments.</p>
+                            
+                            <h4>Endpoint Security</h4>
+                            <p>With employees using personal devices for work, endpoint security becomes critical. Implement endpoint detection and response (EDR) solutions that can identify and mitigate threats across all devices. Ensure that all endpoints have updated antivirus software, firewalls, and security patches.</p>
+                            
+                            <h4>Secure Access</h4>
+                            <p>Replace traditional VPNs with zero-trust network access (ZTNA) solutions that verify every access request regardless of its source. Implement multi-factor authentication (MFA) for all remote access to corporate resources. Consider adopting software-defined perimeters (SDP) for additional security layers.</p>
+                            
+                            <h4>Employee Training</h4>
+                            <p>Human error remains a significant security vulnerability. Provide regular security awareness training that covers phishing recognition, password hygiene, and safe browsing practices. Conduct simulated phishing exercises to reinforce training and identify areas for improvement.</p>
+                            
+                            <h4>Data Protection</h4>
+                            <p>Implement data loss prevention (DLP) solutions to monitor and control data transfers. Encrypt sensitive data both in transit and at rest. Establish clear policies for handling confidential information in remote settings.</p>
+                            
+                            <p>By adopting these practices, organizations can maintain security while enabling productive remote work. The key is to balance security with usability, ensuring that protective measures don't hinder employee productivity.</p>
+                        </div>
+                    </section>
+                    
+                    <section id="news-events" class="page-subsection">
+                        <h2>Upcoming Events</h2>
+                        <p>Join us at industry events, webinars, and conferences.</p>
+                        
+                        <div class="blog-post">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> February 15, 2023</span>
+                                <span><i class="far fa-user"></i> Events Team</span>
+                            </div>
+                            <h3>Federal IT Summit 2023</h3>
+                            <p>3Links Technologies is excited to participate in the Federal IT Summit, taking place March 15-17, 2023, at the Walter E. Washington Convention Center in Washington, DC.</p>
+                            
+                            <p><strong>Event Details:</strong></p>
+                            <ul>
+                                <li><strong>Date:</strong> March 15-17, 2023</li>
+                                <li><strong>Location:</strong> Walter E. Washington Convention Center, Washington, DC</li>
+                                <li><strong>Booth:</strong> #3045</li>
+                            </ul>
+                            
+                            <p>Visit our booth to learn about our latest solutions for federal agencies, including:</p>
+                            <ul>
+                                <li>Secure cloud migration services</li>
+                                <li>Zero-trust architecture implementation</li>
+                                <li>5G-enabled communications solutions</li>
+                                <li>AI-powered cybersecurity analytics</li>
+                            </ul>
+                            
+                            <p>Our experts will be available to discuss your technology challenges and explore how our services can support your mission. Schedule a meeting with our team in advance to ensure dedicated time for your specific requirements.</p>
+                            
+                            <p>We will also be presenting two sessions during the conference:</p>
+                            <ul>
+                                <li><strong>"Implementing Zero-Trust in Federal Environments"</strong> - March 16, 10:00 AM</li>
+                                <li><strong>"Cloud Security Best Practices for Government Agencies"</strong> - March 17, 2:00 PM</li>
+                            </ul>
+                            
+                            <p>To register for the event or schedule a meeting with our team, please visit the <a href="#">official event website</a> or contact us directly.</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Results Page -->
+        <section id="search-results-page" class="page-section">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Search Results</h1>
+                    <p>Results for: <span id="search-query-display"></span></p>
+                </div>
+            </div>
+            
+            <div class="page-content">
+                <div class="container">
+                    <div class="search-results">
+                        <div id="search-results-container">
+                            <!-- Search results will be populated here by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Detail Modal -->
+        <div class="modal" id="service-detail-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="service-modal-title">Service Details</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div id="service-modal-content">
+                    <!-- Service details will be populated here by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- News Detail Modal -->
+        <div class="modal" id="news-detail-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="news-modal-title">News Details</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div id="news-modal-content">
+                    <!-- News details will be populated here by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div>
+                    <div class="footer-logo">3Links Technologies</div>
+                    <p>Providing innovative telecommunications and IT solutions to federal and commercial clients since 2010.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about-page">About Us</a></li>
+                        <li><a href="#services-page">Services</a></li>
+                        <li><a href="#contracts-page">Contract Vehicles</a></li>
+                        <li><a href="#clients-page">Clients</a></li>
+                        <li><a href="#news-page">News & Insights</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#services-page">Network Solutions</a></li>
+                        <li><a href="#services-page">Cybersecurity</a></li>
+                        <li><a href="#services-page">Cloud Services</a></li>
+                        <li><a href="#services-page">Unified Communications</a></li>
+                        <li><a href="#services-page">Data Center Solutions</a></li>
+                        <li><a href="#services-page">IT Consulting</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#" id="privacy-link">Privacy Policy</a></li>
+                        <li><a href="#" id="terms-link">Terms of Service</a></li>
+                        <li><a href="#" id="accessibility-link">Accessibility Statement</a></li>
+                        <li><a href="#sitemap-modal" class="sitemap-link">Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 3Links Technologies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sitemap Modal -->
+    <div class="modal" id="sitemap-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Website Sitemap</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div>
+                <h3>Main Pages</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about-page">About Us</a>
+                        <ul>
+                            <li><a href="#about-overview">Overview</a></li>
+                            <li><a href="#about-mission">Mission & Values</a></li>
+                            <li><a href="#about-leadership">Leadership</a></li>
+                            <li><a href="#about-history">Our History</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#services-page">Services</a>
+                        <ul>
+                            <li><a href="#services-all">All Services</a></li>
+                            <li><a href="#services-telecom">Telecommunications</a></li>
+                            <li><a href="#services-it">IT Services</a></li>
+                            <li><a href="#services-security">Security</a></li>
+                            <li><a href="#services-cloud">Cloud Solutions</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#contracts-page">Contract Vehicles</a>
+                        <ul>
+                            <li><a href="#contracts-federal">Federal Contracts</a></li>
+                            <li><a href="#contracts-commercial">Commercial Contracts</a></li>
+                            <li><a href="#contracts-process">Contracting Process</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#clients-page">Clients</a>
+                        <ul>
+                            <li><a href="#clients-overview">Client Portfolio</a></li>
+                            <li><a href="#clients-federal">Federal Clients</a></li>
+                            <li><a href="#clients-commercial">Commercial Clients</a></li>
+                            <li><a href="#clients-case-studies">Case Studies</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#news-page">News & Insights</a>
+                        <ul>
+                            <li><a href="#news-all">All News</a></li>
+                            <li><a href="#news-company">Company News</a></li>
+                            <li><a href="#news-insights">Industry Insights</a></li>
+                            <li><a href="#news-events">Events</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.querySelector('.nav-menu').classList.remove('active');
+            });
+        });
+        
+        // Page navigation system
+        const pageSections = document.querySelectorAll('.page-section');
+        const navLinks = document.querySelectorAll('.nav-menu a, .page-nav-link, .sitemap-link');
+        
+        // Show the specified page and hide others
+        function showPage(pageId) {
+            pageSections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            const targetPage = document.getElementById(pageId);
+            if (targetPage) {
+                targetPage.classList.add('active');
+                
+                // Update URL hash without scrolling
+                history.replaceState(null, null, `#${pageId}`);
+                
+                // Scroll to top of page
+                window.scrollTo(0, 0);
+            }
+        }
+        
+        // Handle navigation clicks
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href').substring(1);
+                
+                if (targetId === 'home') {
+                    showPage('home');
+                } else if (targetId) {
+                    // Check if it's a modal link
+                    if (targetId.includes('modal')) {
+                        showModal(targetId);
+                    } else {
+                        showPage(targetId);
+                    }
+                }
+            });
+        });
+        
+        // Handle page subsection navigation
+        const pageNavLinks = document.querySelectorAll('.page-nav-link');
+        const pageSubsections = document.querySelectorAll('.page-subsection');
+        
+        pageNavLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Remove active class from all nav links
+                pageNavLinks.forEach(navLink => {
+                    navLink.classList.remove('active');
+                });
+                
+                // Add active class to clicked nav link
+                this.classList.add('active');
+                
+                const targetId = this.getAttribute('href').substring(1);
+                
+                // Hide all subsections
+                pageSubsections.forEach(subsection => {
+                    subsection.classList.remove('active');
+                });
+                
+                // Show target subsection
+                const targetSubsection = document.getElementById(targetId);
+                if (targetSubsection) {
+                    targetSubsection.classList.add('active');
+                }
+            });
+        });
+        
+        // Initialize page based on URL hash
+        function initializePage() {
+            const hash = window.location.hash.substring(1);
+            
+            if (hash && hash !== 'home') {
+                showPage(hash);
+            } else {
+                showPage('home');
+            }
+        }
+        
+        // Initialize page on load
+        window.addEventListener('load', initializePage);
+        
+        // Handle browser back/forward buttons
+        window.addEventListener('hashchange', initializePage);
+        
+        // Search functionality
+        document.getElementById('search-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            performSearch();
+        });
+        
+        document.getElementById('search-input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                performSearch();
+            }
+        });
+        
+        function performSearch() {
+            const searchTerm = document.getElementById('search-input').value.trim();
+            
+            if (searchTerm !== '') {
+                // Show search results page
+                showPage('search-results-page');
+                
+                // Display search query
+                document.getElementById('search-query-display').textContent = `"${searchTerm}"`;
+                
+                // Generate dummy search results
+                const resultsContainer = document.getElementById('search-results-container');
+                resultsContainer.innerHTML = '';
+                
+                // Sample search results data
+                const searchResults = [
+                    { title: 'Network Solutions', page: 'services-page', excerpt: 'Our comprehensive network solutions include design, implementation, and management of secure network infrastructures.' },
+                    { title: 'Cybersecurity Services', page: 'services-page', excerpt: 'Protect your organization with our advanced cybersecurity services including threat detection and incident response.' },
+                    { title: 'Federal Contract Vehicles', page: 'contracts-page', excerpt: 'Explore our federal contract vehicles including GSA Schedule 70, NASA SEWP V, and CIO-SP3.' },
+                    { title: 'About Our Company', page: 'about-page', excerpt: 'Learn about 3Links Technologies, our mission, values, and leadership team.' },
+                    { title: 'Recent News: $10M Contract Award', page: 'news-page', excerpt: '3Links Technologies awarded $10M federal contract for telecommunications modernization.' }
+                ];
+                
+                // Filter results based on search term (simplified for demo)
+                const filteredResults = searchResults.filter(result => 
+                    result.title.toLowerCase().includes(searchTerm.toLowerCase()) || 
+                    result.excerpt.toLowerCase().includes(searchTerm.toLowerCase())
+                );
+                
+                if (filteredResults.length > 0) {
+                    filteredResults.forEach(result => {
+                        const resultElement = document.createElement('div');
+                        resultElement.className = 'search-result-item';
+                        resultElement.innerHTML = `
+                            <h3><a href="#${result.page}">${result.title}</a></h3>
+                            <p>${result.excerpt}</p>
+                            <a href="#${result.page}">Read more</a>
+                        `;
+                        resultsContainer.appendChild(resultElement);
+                    });
+                } else {
+                    resultsContainer.innerHTML = '<p>No results found for your search. Try different keywords.</p>';
+                }
+            }
+        }
+        
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simple CAPTCHA validation
+            const captchaDisplay = document.getElementById('captcha-display').textContent;
+            const captchaInput = document.getElementById('captcha-input').value;
+            
+            if (captchaInput.toUpperCase() !== captchaDisplay) {
+                alert('CAPTCHA code is incorrect. Please try again.');
+                generateNewCaptcha();
+                return;
+            }
+            
+            // Form validation
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            if (!name || !email || !message) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Simulate form submission
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+            generateNewCaptcha();
+        });
+        
+        // Generate new CAPTCHA
+        function generateNewCaptcha() {
+            const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+            let captcha = '';
+            for (let i = 0; i < 6; i++) {
+                captcha += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            document.getElementById('captcha-display').textContent = captcha;
+        }
+        
+        // Initialize CAPTCHA on page load
+        generateNewCaptcha();
+        
+        // Service detail modals
+        document.querySelectorAll('a[data-service]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const service = this.getAttribute('data-service');
+                showServiceModal(service);
+            });
+        });
+        
+        function showServiceModal(service) {
+            const modal = document.getElementById('service-detail-modal');
+            const title = document.getElementById('service-modal-title');
+            const content = document.getElementById('service-modal-content');
+            
+            // Service details data
+            const serviceDetails = {
+                network: {
+                    title: 'Network Solutions',
+                    content: `
+                        <h3>Comprehensive Network Infrastructure Services</h3>
+                        <p>Our network solutions include design, implementation, and management of secure network infrastructures for optimal performance and reliability.</p>
+                        
+                        <h4>Our Approach</h4>
+                        <p>We take a holistic approach to network design, considering your current needs while planning for future growth. Our solutions are scalable, secure, and designed for maximum uptime.</p>
+                        
+                        <h4>Key Services</h4>
+                        <ul>
+                            <li>Network assessment and planning</li>
+                            <li>Infrastructure design and implementation</li>
+                            <li>Network security and monitoring</li>
+                            <li>Performance optimization</li>
+                            <li>Ongoing management and support</li>
+                        </ul>
+                        
+                        <h4>Technologies We Work With</h4>
+                        <p>Cisco, Juniper, Aruba, Palo Alto, Fortinet, and other leading network technology providers.</p>
+                        
+                        <a href="#contact" class="btn">Contact Us to Learn More</a>
+                    `
+                },
+                cybersecurity: {
+                    title: 'Cybersecurity Services',
+                    content: `
+                        <h3>Comprehensive Cybersecurity Solutions</h3>
+                        <p>Protect your organization from evolving threats with our comprehensive cybersecurity services.</p>
+                        
+                        <h4>Our Approach</h4>
+                        <p>We take a risk-based approach to cybersecurity, focusing on protecting your most critical assets while maintaining operational efficiency.</p>
+                        
+                        <h4>Key Services</h4>
+                        <ul>
+                            <li>Security assessment and risk analysis</li>
+                            <li>Threat detection and monitoring</li>
+                            <li>Incident response and recovery</li>
+                            <li>Security awareness training</li>
+                            <li>Compliance and audit support</li>
+                        </ul>
+                        
+                        <h4>Compliance Frameworks</h4>
+                        <p>We help organizations comply with NIST, FISMA, HIPAA, GDPR, and other regulatory requirements.</p>
+                        
+                        <a href="#contact" class="btn">Contact Us to Learn More</a>
+                    `
+                },
+                // Add other services as needed
+            };
+            
+            if (serviceDetails[service]) {
+                title.textContent = serviceDetails[service].title;
+                content.innerHTML = serviceDetails[service].content;
+                showModal('service-detail-modal');
+            }
+        }
+        
+        // News detail modals
+        document.querySelectorAll('a[data-news]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const news = this.getAttribute('data-news');
+                showNewsModal(news);
+            });
+        });
+        
+        function showNewsModal(news) {
+            const modal = document.getElementById('news-detail-modal');
+            const title = document.getElementById('news-modal-title');
+            const content = document.getElementById('news-modal-content');
+            
+            // News details data
+            const newsDetails = {
+                'contract-award': {
+                    title: '3Links Technologies Awarded $10M Federal Contract',
+                    content: `
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> June 15, 2023</span>
+                            <span><i class="far fa-user"></i> Sarah Johnson</span>
+                        </div>
+                        
+                        <p>We are thrilled to announce that 3Links Technologies has been awarded a $10 million contract with a federal agency to modernize their telecommunications infrastructure. This five-year engagement represents a significant milestone for our company and demonstrates our growing capabilities in the federal space.</p>
+                        
+                        <p>The project will involve comprehensive network upgrades, enhanced cybersecurity measures, and migration of key systems to a secure cloud environment. Our team will work closely with agency stakeholders to ensure a smooth transition with minimal disruption to operations.</p>
+                        
+                        <p>"This contract award reflects our commitment to delivering innovative solutions that address the unique challenges faced by federal agencies," said Sarah Johnson, CEO of 3Links Technologies. "We look forward to partnering with the agency to enhance their communications capabilities and support their mission."</p>
+                        
+                        <p>The project is scheduled to begin in Q3 2023, with initial phases focused on assessment and planning. We expect to complete the infrastructure modernization within 24 months, followed by ongoing support and optimization services.</p>
+                        
+                        <h4>Project Highlights</h4>
+                        <ul>
+                            <li>Modernization of legacy telecommunications systems</li>
+                            <li>Implementation of secure cloud infrastructure</li>
+                            <li>Enhanced cybersecurity capabilities</li>
+                            <li>Improved collaboration tools for agency staff</li>
+                        </ul>
+                        
+                        <p>This contract builds on our successful track record of delivering technology solutions to federal agencies. We are committed to exceeding expectations and delivering value throughout the engagement.</p>
+                    `
+                },
+                // Add other news items as needed
+            };
+            
+            if (newsDetails[news]) {
+                title.textContent = newsDetails[news].title;
+                content.innerHTML = newsDetails[news].content;
+                showModal('news-detail-modal');
+            }
+        }
+        
+        // Modal functionality
+        function showModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.style.display = 'flex';
+                document.body.style.overflow = 'hidden'; // Prevent scrolling
+            }
+        }
+        
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto'; // Restore scrolling
+            }
+        }
+        
+        // Close modal when clicking close button
+        document.querySelectorAll('.close-modal').forEach(button => {
+            button.addEventListener('click', function() {
+                const modal = this.closest('.modal');
+                closeModal(modal.id);
+            });
+        });
+        
+        // Close modal when clicking outside content
+        document.querySelectorAll('.modal').forEach(modal => {
+            modal.addEventListener('click', function(e) {
+                if (e.target === this) {
+                    closeModal(this.id);
+                }
+            });
+        });
+        
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                document.querySelectorAll('.modal').forEach(modal => {
+                    if (modal.style.display === 'flex') {
+                        closeModal(modal.id);
+                    }
+                });
+            }
+        });
+        
+        // Load more news functionality
+        document.getElementById('load-more-news').addEventListener('click', function() {
+            // Simulate loading more news
+            const newsGrid = document.querySelector('.news-grid');
+            const newNewsItem = document.createElement('div');
+            newNewsItem.className = 'news-card';
+            newNewsItem.innerHTML = `
+                <div class="news-image">
+                    <span>News Image</span>
+                </div>
+                <div class="news-content">
+                    <div class="news-date">January 15, 2023 | Company News</div>
+                    <h3>3Links Technologies Expands Cloud Services Division</h3>
+                    <p>We're excited to announce the expansion of our cloud services division with new hires and enhanced capabilities to better serve our clients.</p>
+                    <a href="#news-detail" class="read-more" data-news="cloud-expansion">Read More</a>
+                </div>
+            `;
+            
+            newsGrid.appendChild(newNewsItem);
+            
+            // Add click event to the new "Read More" link
+            newNewsItem.querySelector('a[data-news]').addEventListener('click', function(e) {
+                e.preventDefault();
+                const news = this.getAttribute('data-news');
+                showNewsModal(news);
+            });
+            
+            // Show message after loading a few items
+            const currentItems = document.querySelectorAll('.news-card').length;
+            if (currentItems >= 9) {
+                this.style.display = 'none';
+                const message = document.createElement('p');
+                message.textContent = 'All news items loaded.';
+                message.style.textAlign = 'center';
+                message.style.marginTop = '20px';
+                this.parentNode.appendChild(message);
+            }
+        });
+        
+        // Legal page modals (simplified for demo)
+        document.getElementById('privacy-link').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('Privacy policy information would be displayed here in a real implementation.');
+        });
+        
+        document.getElementById('terms-link').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('Terms of service information would be displayed here in a real implementation.');
+        });
+        
+        document.getElementById('accessibility-link').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('Accessibility statement would be displayed here in a real implementation.');
+        });
+        
+        // Initialize the first page subsection as active
+        document.querySelectorAll('.page-subsection').forEach((subsection, index) => {
+            if (index === 0) {
+                subsection.classList.add('active');
+            } else {
+                subsection.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
